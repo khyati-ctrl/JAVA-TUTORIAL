@@ -12,5 +12,6 @@ public class EvenAndOdd {
         else {
             System.out.println("The seat is odd-numbered.");
         }
+        sc.close();
     }
 }
