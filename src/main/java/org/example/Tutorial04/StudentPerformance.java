@@ -6,7 +6,7 @@ class Student{
     String name;
     double[] marks= new double[3];
     double attendancePercentage;
-    void displayBill(){
+    void display(){
         double total=0;
         for(int i=0;i<3;i++){
             total+=marks[i];
@@ -44,7 +44,7 @@ public class StudentPerformance {
         }
         System.out.println("\nStudent Performance Record");
         for(int i=0;i<5;i++){
-            students[i].displayBill();
+            students[i].display();
         }
     }
 }
