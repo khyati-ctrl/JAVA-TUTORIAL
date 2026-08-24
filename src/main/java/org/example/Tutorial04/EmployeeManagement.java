@@ -45,5 +45,6 @@ public class EmployeeManagement {
             employees[i].display();
             employees[i].bonusCalc();
         }
+        sc.close();
     }
 }

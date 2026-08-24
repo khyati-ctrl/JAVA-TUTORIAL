@@ -46,5 +46,6 @@ public class StudentPerformance {
         for(int i=0;i<5;i++){
             students[i].display();
         }
+        sc.close();
     }
 }

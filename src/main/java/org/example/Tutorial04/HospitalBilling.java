@@ -42,5 +42,6 @@ public class HospitalBilling {
             patients[i].display();
             patients[i].finalFee();
         }
+        sc.close();
     }
 }

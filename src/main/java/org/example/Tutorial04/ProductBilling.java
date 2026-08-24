@@ -43,5 +43,6 @@ public class ProductBilling {
         for(int i=0;i<5;i++){
             products[i].displayBill();
         }
+        sc.close();
     }
 }
